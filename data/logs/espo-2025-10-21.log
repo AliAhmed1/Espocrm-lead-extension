@@ -1,0 +1,7 @@
+[2025-10-21 22:54:34] WARNING: E_WARNING: rename(data\tmp\tmp6F85.tmp,data/cache/application/classmapControllers.php): Access is denied (code: 5)
+[2025-10-21 23:29:04] WARNING: E_WARNING: rename(data\tmp\tmp800.tmp,data/cache/application/entityAcl.php): Access is denied (code: 5)
+[2025-10-21 23:32:16] WARNING: E_WARNING: rename(data\tmp\tmpF5FC.tmp,data/cache/application/classmapControllers.php): Access is denied (code: 5)
+[2025-10-21 23:40:05] WARNING: E_WARNING: rename(data\tmp\tmp1C8B.tmp,data/cache/application/ormMetadata.php): Access is denied (code: 5)
+[2025-10-21 23:45:50] WARNING: E_WARNING: rename(data\tmp\tmp5F57.tmp,data/cache/application/objMetadata.php): Access is denied (code: 5)
+[2025-10-21 23:45:50] WARNING: E_WARNING: rename(data\tmp\tmp60CB.tmp,data/cache/application/classmapControllers.php): Access is denied (code: 5)
+[2025-10-21 23:57:29] WARNING: E_WARNING: rename(data\tmp\tmpC2B.tmp,data/cache/application/classmapRepositories.php): Access is denied (code: 5)
