@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "hasPhone": {
+            "type": "bool",
+            "default": false,
+            "calculated": true,
+            "formula": "this.phoneNumber != ''"
+        }
+    }
+}

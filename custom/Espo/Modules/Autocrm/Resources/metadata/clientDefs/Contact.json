@@ -1,0 +1,12 @@
+{
+  "recordViews": {
+    "list": "custom:views/contact/record/list"
+  },
+     "listFilters": {
+        "hasPhone": {
+            "label": "Has Phone",
+            "type": "bool",
+            "field": "phoneNumber"
+        }
+    }
+}
